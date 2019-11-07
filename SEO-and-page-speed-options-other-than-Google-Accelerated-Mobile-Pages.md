@@ -4,13 +4,16 @@ We read: "AMP itself is not a ranking signal. Google Search is using mobile spee
 
 Clearly load time for page & sites will be helped by:
 
-Use a Content Delivery Network (CDN).
-Resize to needed actual size all images.
-Using a "minimizer" for JavaScript and CSS files.
-Use file compression.
-Checking for errors in the sql / other database in the cms.
-OPTIONS: Make "AMP stand-alone" pages! See: Enhance AMP content for Google Search > https://developers.google.com/search/docs/guides/enhance-amp
-
-RELATED: Page speed > https://developers.google.com/speed | AMP and SEO > https://amp.dev/documentation/guides-and-tutorials/optimize-and-measure/discovery/ and What’s in an AMP URL? > https://developers.googleblog.com/2017/02/whats-in-amp-url.html
+* Use a Content Delivery Network (CDN).
+* Resize to needed actual size all images.
+* Using a "minimizer" for JavaScript and CSS files.
+* Use file compression.
+* Checking for errors in the sql / other database in the cms.
 
 // up in full for 11/12/19
+
+
+Further reading:
+
+AMP stand-alone content > https://developers.google.com/search/docs/guides/enhance-amp |
+Page speed > https://developers.google.com/speed | AMP and SEO > https://amp.dev/documentation/guides-and-tutorials/optimize-and-measure/discovery/ and What’s in an AMP URL? > https://developers.googleblog.com/2017/02/whats-in-amp-url.html
