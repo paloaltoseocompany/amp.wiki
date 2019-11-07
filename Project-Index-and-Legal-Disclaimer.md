@@ -18,12 +18,11 @@ Please note that the information provided by Ardan Michael Blum is subject to a 
 
 MODIFICATIONS
 
-Ardan Michael Blum and/or A.Blum Localization Services Palo Alto (where applied) shall reserve the right at any time it may deem fit, to modify, alter and or discontinue, whether temporarily or permanently, our web content, or any part thereof, with or without prior notice. In addition, we shall not be held liable to you or to any third party for any such alteration, modification, suspension and/or discontinuance of our Services, or any part thereof.
+Ardan Michael Blum and/or A.Blum Localization Services Palo Alto (where applied) shall reserve the right at any time it may deem fit, to modify, alter and or discontinue, whether temporarily or permanently, our web content, or any part thereof, with or without prior notice. 
 
 RELEASE
 
 In the event you have a dispute, you agree to release Ardan Michael Blum and/or A.Blum Localization Services Palo Alto (where applied) (and its officers, directors, employees, agents, parent subsidiaries, affiliates, co-branders, partners and any other third parties) from claims, demands and damages (actual and consequential) of every kind and nature, known and unknown, suspected or unsuspected, disclosed and undisclosed, arising out of or in any way connected to such dispute.
-
 
 CONTACT
 
