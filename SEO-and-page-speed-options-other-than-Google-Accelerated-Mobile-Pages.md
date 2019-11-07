@@ -1,4 +1,4 @@
-Why bother with AMP for Ranking?
+**## # # Google AMP  -- Accelerated Mobile Pages -- are not a ranking signal so why bother with AMP for SEO? # **
 
 We read: "AMP itself is not a ranking signal. Google Search is using mobile speed as a ranking factor, but sites can be fast by using a variety of techniques, including AMP. That is, Google Search applies the same standard to all pages, regardless of the technology used to build the page." [FAQ by Google employee Dong Hwi Lee at https://support.google.com/webmasters/thread/2097038?hl=en]
 
