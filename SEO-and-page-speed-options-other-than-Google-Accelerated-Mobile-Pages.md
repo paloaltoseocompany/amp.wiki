@@ -10,7 +10,7 @@ Clearly load time for page & sites will be helped by:
 * Use file compression.
 * Checking for errors in the sql / other database in the cms.
 
-// up in full for 11/12/19
+// Being updated // Not finished yet!
 
 
 Further reading:
