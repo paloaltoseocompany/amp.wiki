@@ -15,5 +15,6 @@ Clearly load time for page & sites will be helped by:
 
 Further reading:
 
-AMP stand-alone content > https://developers.google.com/search/docs/guides/enhance-amp |
-Page speed > https://developers.google.com/speed | AMP and SEO > https://amp.dev/documentation/guides-and-tutorials/optimize-and-measure/discovery/ and What’s in an AMP URL? > https://developers.googleblog.com/2017/02/whats-in-amp-url.html
+AMP stand-alone content > https://developers.google.com/search/docs/guides/enhance-amp
+Page speed > https://developers.google.com/speed
+AMP and SEO > https://amp.dev/documentation/guides-and-tutorials/optimize-and-measure/discovery/ and What’s in an AMP URL? > https://developers.googleblog.com/2017/02/whats-in-amp-url.html
