@@ -6,9 +6,13 @@ Clearly load time for page & sites will be helped by:
 
 * Use a Content Delivery Network (CDN).
 * Resize to needed actual size all images.
-* Using a "minimizer" for JavaScript and CSS files.
 * Use file compression.
-* Checking for errors in the sql / other database in the cms.
+* Combine files - especially similar types of files. Example: All CSS into one file. All Javascript into one file.
+* Use asynchronous loading for your JavaScript files - In other words they do not all load at the same time.
+* Check the TTFB (time to first byte) and read this: [https://kinsta.com/blog/ttfb/](https://kinsta.com/blog/ttfb/)
+* Check the [DNS Speed Comparison Reports](http://www.solvedns.com/dns-comparison/)
+
+
 
 // Being updated // Not finished yet!
 
