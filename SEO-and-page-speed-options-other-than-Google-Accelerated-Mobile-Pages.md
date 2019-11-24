@@ -9,9 +9,11 @@ Clearly load time for page & sites will be helped by:
 * Use file compression.
 * Combine files - especially similar types of files. Example: All CSS into one file. All Javascript into one file.
 * Use asynchronous loading for your JavaScript files - In other words they do not all load at the same time.
-* Check the TTFB (time to first byte) and read this: [https://kinsta.com/blog/ttfb/](https://kinsta.com/blog/ttfb/)
+* Check the TTFB (time to first byte) and read this: [https://kinsta.com/blog/ttfb/](https://kinsta.com/blog/ttfb/) and you measure TTFB in [Google Chrome by launching DevTools](https://developers.google.com/web/tools/chrome-devtools/resources) as well as via several other sites such as: [https://tools.keycdn.com/performance](https://tools.keycdn.com/performance), [https://tools.pingdom.com/](https://tools.pingdom.com/), [https://www.webpagetest.org/](https://www.webpagetest.org/) and/or [https://gtmetrix.com/](https://gtmetrix.com/).
 * Check the [DNS Speed Comparison Reports](http://www.solvedns.com/dns-comparison/)
 
+Related:
+"[Where Are Your Google Cloud Data Center Locations?](https://kinsta.com/knowledgebase/google-cloud-data-center-locations/)"
 
 
 // Being updated // Not finished yet!
