@@ -1,3 +1,9 @@
+About this project: The purpose of what is now a short page, [hopefully to be expanded into a substantial document] is to question the use of  Accelerated Mobile Pages for SEO needs. 
+
+Load time may be critical to users but AMP seems to be a less than essential tool for ranking success.
+
+The objective here is to allow users / visitors to this page to propose working alternatives for page speed.
+
 Google AMP / Accelerated Mobile Pages are not a ranking signal so why bother with AMP for SEO? 
 
 We read: "AMP itself is not a ranking signal. Google Search is using mobile speed as a ranking factor, but sites can be fast by using a variety of techniques, including AMP. That is, Google Search applies the same standard to all pages, regardless of the technology used to build the page." [FAQ by Google employee Dong Hwi Lee at [https://support.google.com/webmasters/thread/2097038?hl=en](https://support.google.com/webmasters/thread/2097038?hl=en)]
